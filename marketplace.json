@@ -1,0 +1,18 @@
+{
+  "name": "otakuf-zcode-plugins",
+  "plugins": [
+    {
+      "name": "continue-work-button",
+      "source": "./continue-work-button",
+      "version": "0.2.0",
+      "description": "Кнопка в чате «Продолжить работу»: одним нажатием отправляет настраиваемый промпт в текущую сессию.",
+      "displayName": "Продолжить работу",
+      "description_i18n": {
+        "en": "A chat button that instantly sends a configurable prompt into the current session.",
+        "zh-CN": "聊天中的「继续工作」按钮：一键向当前会话发送可配置的提示词。",
+        "ru-RU": "Кнопка в чате «Продолжить работу»: одним нажатием отправляет настраиваемый промпт в текущую сессию."
+      },
+      "category": "productivity"
+    }
+  ]
+}

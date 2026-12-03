@@ -1,0 +1,66 @@
+{
+  "name": "continue-work-button",
+  "version": "0.2.0",
+  "description": "Кнопка в чате «Продолжить работу»: одним нажатием отправляет настраиваемый промпт в текущую сессию.",
+  "description_i18n": {
+    "en": "A chat button that instantly sends a configurable prompt into the current session.",
+    "zh-CN": "聊天中的「继续工作」按钮：一键向当前会话发送可配置的提示词。"
+  },
+  "author": {
+    "name": "otakuf"
+  },
+  "license": "MIT",
+  "extension": {
+    "engines": {
+      "zcode": "^1.4.0"
+    },
+    "main": "extension/main.mjs",
+    "activationEvents": [
+      "onAvailable"
+    ],
+    "grants": [
+      "sessions.write"
+    ],
+    "contributes": {
+      "commands": [
+        {
+          "id": "continue",
+          "title": "Продолжить работу"
+        }
+      ]
+    }
+  },
+  "slots": {
+    "composer.status": [
+      {
+        "id": "continue-btn",
+        "target": {
+          "command": "continue"
+        },
+        "title": "Продолжить работу",
+        "icon": "zap",
+        "order": 0
+      }
+    ]
+  },
+  "userConfig": {
+    "label": {
+      "type": "string",
+      "title": "Название кнопки",
+      "description": "Текст на кнопке в чате (до 40 символов).",
+      "default": "Продолжить"
+    },
+    "tooltip": {
+      "type": "string",
+      "title": "Подсказка",
+      "description": "Всплывающая подсказка при наведении на кнопку (до 200 символов).",
+      "default": "Продолжить работу"
+    },
+    "prompt": {
+      "type": "string",
+      "title": "Текст промпта",
+      "description": "Промпт, который отправляется в чат при нажатии кнопки.",
+      "default": "Продолжить работу"
+    }
+  }
+}
