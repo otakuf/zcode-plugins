@@ -11,6 +11,8 @@ zcode-plugins/
 ├── marketplace.json        # marketplace catalog (plugin list)
 ├── CHANGELOG.md            # plugin change history (ru)
 ├── CHANGELOG.en.md         # plugin change history (en)
+├── assets/                 # screenshots and icons for the docs
+│   └── img/
 ├── continue-work-button/   # each plugin lives in its own folder
 │   ├── .zcode-plugin/
 │   │   └── plugin.json     # plugin manifest
@@ -24,6 +26,8 @@ To add a new plugin: create a `<plugin-name>/` folder and add an entry to `marke
 ## Plugins
 
 ### continue-work-button (v0.2.0)
+
+![The "Continue" button in the chat composer](assets/img/continue-work-button.png)
 
 A **"⚡ Continue"** button in the chat composer. One click sends a configurable prompt straight into the current session (if the agent is busy, the prompt is queued).
 
